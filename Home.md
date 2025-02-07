@@ -1,1 +1,13 @@
-Welcome to the project-futuredevs wiki!
+Welcome to the FutureDevs Wiki!
+
+## Project Members  
+- Daren Xu
+- Israel Majekodunmi
+- Komalpreet Kaur
+- Mashhood Rafeh
+- Pranav Gupta
+- Spencer Schmidt
+
+## Meeting Notes
+- [January 30, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-01.30)
+- [Febraury 6, 2025]()
