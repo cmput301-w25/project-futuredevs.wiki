@@ -1,4 +1,4 @@
-📅 Date: Thursday January 30 2024  
+📅 Date: Thursday, January 30, 2025  
 🕒 Time: 5pm to 9pm  
 📍 Location: In-person Lab  
 👥 Attendees: Israel Majekodunmi, Mashhood Rafeh, Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu  
