@@ -10,4 +10,4 @@ Welcome to the FutureDevs Wiki!
 
 ## Meeting Notes
 - [January 30, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-01.30)
-- [Febraury 6, 2025]()
+- [Febraury 6, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-02.06)
