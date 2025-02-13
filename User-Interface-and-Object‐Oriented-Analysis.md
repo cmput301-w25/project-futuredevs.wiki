@@ -9,6 +9,6 @@ Here we have mockups of all currently planned views for the application. As of r
 ## User Interface Storyboarding
 ![Part 2 UI Storyboard](https://github.com/user-attachments/assets/48e2ef7b-3e68-4a44-a97f-8124507209d0)
 
-In the storyboarding of our application, certain views are displayed based on conditions, thus, conditional actions are given in text. Non-conditional arrows do not have text associated with them.
+In the storyboarding of our application, certain views are displayed based on conditions, thus, conditional actions are given in text. Non-conditional arrows do not have text associated with them. Certain parts of the storyboard were omitted for redundancies such that the storyboarding for creating a new mood is the same as the storyboarding for editing a mood.
 
 ## Class-Responsiblity-Collaborator (CRC) Cards
