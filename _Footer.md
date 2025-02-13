@@ -1,4 +1,6 @@
 **Quick Navigation Panel**
+***
+
 - [Home](https://github.com/cmput301-w25/project-futuredevs/wiki)
 
 **Project Team Information**
