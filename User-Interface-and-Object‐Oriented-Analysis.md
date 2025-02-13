@@ -1,0 +1,14 @@
+## Application Designs
+In this page, we layout detailed design information for each of the views of our application along with the storyboard sequencing for using our application.
+
+## User Interface Mockups
+![Part 2 UI Mockups](https://github.com/user-attachments/assets/9f59d629-dab3-42c7-b8e3-1795d30f7ce5)
+
+Here we have mockups of all currently planned views for the application. As of right now, some icons are placeholders and will likely change at a later point in time such as the icons used for the moods.
+
+## User Interface Storyboarding
+![Part 2 UI Storyboard](https://github.com/user-attachments/assets/48e2ef7b-3e68-4a44-a97f-8124507209d0)
+
+In the storyboarding of our application, certain views are displayed based on conditions, thus, conditional actions are given in text. Non-conditional arrows do not have text associated with them.
+
+## Class-Responsiblity-Collaborator (CRC) Cards
