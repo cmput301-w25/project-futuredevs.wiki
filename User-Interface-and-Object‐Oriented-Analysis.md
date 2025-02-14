@@ -12,3 +12,6 @@ Here we have mockups of all currently planned views for the application. As of r
 In the storyboarding of our application, certain views are displayed based on conditions, thus, conditional actions are given in text. Non-conditional arrows do not have text associated with them. Certain parts of the storyboard were omitted for redundancies such that the storyboarding for creating a new mood is the same as the storyboarding for editing a mood.
 
 ## Class-Responsiblity-Collaborator (CRC) Cards
+![crccards-Page-1 drawio (1)](https://github.com/user-attachments/assets/26cc36ca-309d-4cd0-954d-e33c302e82f1)
+![crccards-Page-2 drawio](https://github.com/user-attachments/assets/779b6f4e-a894-4156-959d-b2e3baf51a00)
+
