@@ -23,7 +23,7 @@ As a participant, I want to add a mood event to my mood history, so I can track 
 As a developer, I want to set up a database for storing mood events associated with users.
 
 **Tasks:**
-- [ ] Configure Firestore database structure
+- [ ] Configure Firestore database 
 - [ ] Implement user-mood relationship in the database
 - [ ] Test database connection and retrieval
 
