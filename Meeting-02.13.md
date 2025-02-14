@@ -6,7 +6,10 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 ## Meeting Notes
 Israel and Mashhood could not make it to todays meeting, although Mashhood has plans to meet with the TA at a later time. Discussed with the TA the current
 
+## Tasks Finished
+
+
 ## Planned Tasks
-- Spencer will 
+
 
 ## To Do
