@@ -7,7 +7,7 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 Israel and Mashhood could not make it to todays meeting, although Mashhood has plans to meet with the TA at a later time. Discussed with the TA the current
 
 ## Tasks Finished
-
+Daren Xu, Spencer Schmidt and Mashhood Rafeh completed the Figma UI design. Daren Xu did PostFilter screen.
 
 ## Planned Tasks
 
