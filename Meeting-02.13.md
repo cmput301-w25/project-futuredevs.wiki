@@ -7,9 +7,7 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 Israel and Mashhood could not make it to todays meeting, although Mashhood has plans to meet with the TA at a later time. Discussed with the TA the current
 
 ## Tasks Finished
-Daren Xu, Spencer Schmidt and Mashhood Rafeh completed the Figma UI design. Daren Xu did PostFilter screen.
+Daren Xu, Spencer Schmidt and Mashhood Rafeh completed the Figma UI design. Daren Xu created the posts filtering screen, Mashhood created the map screen, and Spencer created the remaining screens and the storyboarding.
 
 ## Planned Tasks
-
-
-## To Do
+Finish the CRC cards as well as finish creating the requirements/sub-issues for the user stories and assign risks and story points to each issue
