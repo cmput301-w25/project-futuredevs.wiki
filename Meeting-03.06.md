@@ -9,6 +9,7 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 ## Tasks Started or Finished
 - Spencer has started work on US 01.01.01 and is working on integrating Firebase into the project. Daren Xu has completed the UI for login page, the home page and the new mood page. Daren Xu is now working on user story 1.04.1, which is the UI for view mood page and its functionality.
 - Pranav worked on Navbar functionality, merging signup/login page with the app and created XML files for Search and Notifications tab.
+- Israel complete US 03.01.01 for the profile creation, the login and signup.
 
 
 ## Planned Tasks
