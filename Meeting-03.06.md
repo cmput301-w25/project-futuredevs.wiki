@@ -12,4 +12,4 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 
 ## Planned Tasks
 - Attempt to finish as many of the issues planned to be finished by the Halfway Milestone as possible (may need to re-assess the halfway completable issues)
-- Spencer will finish the database integration and start work on other user stories by Saturday
+- Spencer will finish the database integration and start work on other user stories by Saturday (Sunday at the lastest)
