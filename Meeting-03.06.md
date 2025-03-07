@@ -6,7 +6,9 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 ## Meeting Notes
 
 
-## Tasks Finished
+## Tasks Started or Finished
+- Spencer has started work on US 01.01.01 and is working on integrating Firebase into the project.
 
 
 ## Planned Tasks
+- Spencer will finish the database integration and start work on other user stories by Saturday
