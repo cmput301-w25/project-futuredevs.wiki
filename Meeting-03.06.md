@@ -17,4 +17,4 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 - Attempt to finish as many of the issues planned to be finished by the Halfway Milestone as possible (may need to re-assess the halfway completable issues)
 - Spencer will finish the database integration and start work on other user stories by Saturday (Sunday at the latest)
 - Pranav will work on merging code, UI functionality and user stories US 05.01.01, US 05.02.01 and US 01.05.01.
-- Mashhood will finish and submit pull requests for both US 05.03.01 #18 and has started US 04.02.01 #13 
+- Mashhood will finish and submit pull requests for both US 05.03.01 #18 and US 04.02.01 #13 
