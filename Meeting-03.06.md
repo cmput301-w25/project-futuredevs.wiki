@@ -1,5 +1,5 @@
 Date: Thursday, March 6, 2025  
-Time:   
+Time: 6:00PM - 8:00PM  
 Location: In-person Lab  
 Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Rafeh, Israel Majekodunmi  
 
