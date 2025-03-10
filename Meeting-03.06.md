@@ -11,6 +11,7 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 - Pranav worked on Navbar functionality, merging signup/login page with the app and created XML files for Search and Notifications tab.
 - Israel complete US 03.01.01 for the profile creation, the login and signup.
 - Mashhood is finishing up US 05.03.01 #18 and has started US 04.02.01 #13
+- Komal had completed implementing location permissions and started US 04.01.0.
 
 
 ## Planned Tasks
