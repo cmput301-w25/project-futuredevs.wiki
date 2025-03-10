@@ -3,4 +3,5 @@
 
 ## User Interface Mockups
 The user interface mockups for this part of the project remain the same 
-[futuredevs_application_uml.drawio.pdf](https://github.com/user-attachments/files/19171695/futuredevs_application_uml.drawio.pdf)
+
+![futuredevs_application_uml drawio](https://github.com/user-attachments/assets/63b0b540-3aea-40a8-a605-a9da96d30667)
