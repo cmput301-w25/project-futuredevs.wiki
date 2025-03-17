@@ -14,3 +14,4 @@ Welcome to the FutureDevs Wiki!
 - [February 13, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-02.13)
 - [February 27, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-02.27)
 - [March 6, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-03.06)
+- [March 13, 2025](https://github.com/cmput301-w25/project-futuredevs/wiki/Meeting-03.13)
