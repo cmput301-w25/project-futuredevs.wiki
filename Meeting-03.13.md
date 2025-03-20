@@ -10,3 +10,4 @@ During the meeting, the current progress of the application was demoed to the TA
 - Spencer will finish the mood adding by next Thursday
 - Pranav will work on user searching and user profiles
 - Daren will work on mood viewing
+- Mashhood will work on adding mood emojicons
