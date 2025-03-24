@@ -7,4 +7,4 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 Discussions with the continued progress on the application were held with the TA. Current work that each member was working on in the past days were merged together in order to determine how to continue progress and to determine how best to finish the project before the deadline and how to distribute the work.
 
 ## Planned Tasks
-- Spencer will work on the commenting features and will finish them before Tuesday
+- Spencer will work on the commenting features (US 05.07.01 and US 05.07.02) and will finish them before Tuesday
