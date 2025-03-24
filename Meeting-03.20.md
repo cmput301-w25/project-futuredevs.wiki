@@ -1,0 +1,10 @@
+Date: Thursday, March 20, 2025  
+Time: 5:00PM - 7:00PM  
+Location: In-person Lab  
+Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Rafeh, Israel Majekodunmi  
+
+## Meeting Notes
+Discussions with the continued progress on the application were held with the TA. Current work that each member was working on in the past days were merged together in order to determine how to continue progress and to determine how best to finish the project before the deadline and how to distribute the work.
+
+## Planned Tasks
+- Spencer will work on the commenting features and will finish them before Tuesday
