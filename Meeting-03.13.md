@@ -6,6 +6,10 @@ Attendees: Komalpreet Kaur, Pranav Gupta, Spencer Schmidt, Daren Xu, Mashhood Ra
 ## Meeting Notes
 During the meeting, the current progress of the application was demoed to the TA. Furthermore, the completion and progress of the issues/user stories was explained to the TA. Began discussions on how to proceed with getting issues finished for Part 4.
 
+## Tasks Started or Finished
+- Pranav started working on view profile and fixing minor bugs with user search and follow requests.
+
+
 ## Planned Tasks
 - Spencer will finish the mood adding by next Thursday
 - Pranav will work on user searching and user profiles
