@@ -8,6 +8,7 @@ During the meeting, the current progress of the application was demoed to the TA
 
 ## Tasks Started or Finished
 - Pranav started working on view profile and fixing minor bugs with user search and follow requests.
+- Komal finished storing the location of the user.
 
 
 ## Planned Tasks
@@ -16,3 +17,4 @@ During the meeting, the current progress of the application was demoed to the TA
 - Daren will work on mood viewing
 - Mashhood will work on adding mood emojicons
 - Israel will work on completing the upload photo 
+- Komal will work on implementing the geolocation calulation.
