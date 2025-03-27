@@ -2,9 +2,9 @@
 In this page, we layout detailed design information for each of the views of our application along with the storyboard sequencing for using our application for parts 2, 3 and 4 of the project.
 
 **Page Details**
-- [Part 2 Application Design]()
-- [Part 3 Application Design]()
-- [Part 4 Application Design]()
+- [Part 2 Application Design](https://github.com/cmput301-w25/project-futuredevs/wiki/User-Interface-and-Object%E2%80%90Oriented-Analysis#part-2-application-design)
+- [Part 3 Application Design](https://github.com/cmput301-w25/project-futuredevs/wiki/User-Interface-and-Object%E2%80%90Oriented-Analysis#part-3-application-design)
+- [Part 4 Application Design](https://github.com/cmput301-w25/project-futuredevs/wiki/User-Interface-and-Object%E2%80%90Oriented-Analysis#part-4-application-design)
 
 ***
 
