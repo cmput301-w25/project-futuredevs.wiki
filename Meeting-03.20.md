@@ -15,3 +15,4 @@ Discussions with the continued progress on the application were held with the TA
 - Israel work on completing user story 04 all the mood filters for filtering emotion, time and keyword also he will complete the deleting mood 
 - Pranav will work on finishing the view profile feature (US 03.03.01), edit mood, US 07.01.01, and start working on unit tests.
 - Komal will work on completing the remaining the geolocation functionalities like the map, and adding markers.
+- Mashhood will work on the adding emojis user story
