@@ -1,6 +1,13 @@
 ## Application Designs
 In this page, we layout detailed design information for each of the views of our application along with the storyboard sequencing for using our application for parts 2, 3 and 4 of the project.
 
+**Page Details**
+- [Part 2 Application Design]()
+- [Part 3 Application Design]()
+- [Part 4 Application Design]()
+
+***
+
 # Part 2 Application Design
 **User Interface Mockups**
 ![Part 2 UI Mockups](https://github.com/user-attachments/assets/9f59d629-dab3-42c7-b8e3-1795d30f7ce5)
