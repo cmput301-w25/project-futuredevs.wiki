@@ -10,7 +10,7 @@ Discussed the current progress of the project with the TA and discussed with the
 Since the last meeting:
 - Spencer has finished the commenting feature (US 05.07.01 and US 05.07.02) including allowing comments to be nested and made backend changes to allow for better separation of the UI and database.
 - Pranav has finished edit mood (US 01.05.01) and has started working on US 07.01.01.
-- Israel finished filter mood and will work on unit test
+- Israel finished filter mood 
 
 ***
 
@@ -18,4 +18,5 @@ Since the last meeting:
 ## Planned Tasks
 - Spencer will modify the view screens to show the correct information such as showing the correct mood emoji and colours and add indicators to moods to indicate if they are public or private.
 - Pranav will Finish US 07.01.01 by Friday and will start working on unit tests.
+- Israel will work on unit test and instrumented tests
 ***
