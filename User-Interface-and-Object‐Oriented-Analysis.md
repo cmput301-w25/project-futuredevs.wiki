@@ -26,7 +26,6 @@ In the storyboarding of our application, certain views are displayed based on co
 # Part 3 Application Design
 For Part 3 of the project, our user interface and storyboarding did not change and as such new mockups were not required.
 
-# Part 4 Application Desi
+# Part 4 Application Design
 ![Part 4 UI Mockups (1)](https://github.com/user-attachments/assets/c86c0c9f-76c7-470b-83d9-4d86a9f4f59e)
-gn
 ![Part 4 UI Storyboard](https://github.com/user-attachments/assets/c719cdff-e40b-4209-b651-3aebef94d44a)
