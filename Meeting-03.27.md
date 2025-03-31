@@ -12,6 +12,7 @@ Since the last meeting:
 - Pranav has finished edit mood (US 01.05.01) and has started working on US 07.01.01.
 - Israel finished filter mood 
 - Daren has finished moodviewing and the UI for the map page.
+- Komal has finished map functionality with mood markers working
 
 ***
 
@@ -21,4 +22,5 @@ Since the last meeting:
 - Pranav will Finish US 07.01.01 by Friday and will start working on unit tests.
 - Israel will work on unit test and instrumented tests
 - Daren will update the github description for the project
+- Finish up small changes like mood markers being color coordinated to moods.
 ***
